@@ -1,0 +1,8 @@
+anthropic>=0.39.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+# Evaluation
+trulens>=1.0.0
+trulens-providers-openai>=1.0.0
+openai>=1.0.0
+trulens-dashboard>=1.0.0
